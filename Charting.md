@@ -87,7 +87,7 @@ Designates the time signature for the specified measure of the song.
 
 It is very important to note that the values for the time signature are in reverse. It is also worth mentioning that this is purely cosmetic. The only thing that this value will affect is the placement of the thin measure lines on the playfield.
 
-## SFL
+## SLP
 
 Designates the speed of the playfield at the specified measure of the song.
 
